@@ -1,5 +1,5 @@
 CMakeFiles/ui_node.dir/src/ui_node.cpp.o: \
- /home/ertoto/RTAssig/src/assignment1_rt/src/ui_node.cpp \
+ /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/src/assignment1_rt/src/ui_node.cpp \
  /usr/include/stdc-predef.h \
  /opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp \
  /usr/include/c++/13/csignal \

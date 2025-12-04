@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/ertoto/RTAssig/src/assignment1_rt
+CMAKE_SOURCE_DIR = /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/src/assignment1_rt
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/ertoto/RTAssig/build/assignment1_rt
+CMAKE_BINARY_DIR = /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt
 
 # Utility rule file for assignment1_rt_uninstall.
 
@@ -67,7 +67,7 @@ include CMakeFiles/assignment1_rt_uninstall.dir/compiler_depend.make
 include CMakeFiles/assignment1_rt_uninstall.dir/progress.make
 
 CMakeFiles/assignment1_rt_uninstall:
-	/usr/bin/cmake -P /home/ertoto/RTAssig/build/assignment1_rt/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
+	/usr/bin/cmake -P /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
 
 assignment1_rt_uninstall: CMakeFiles/assignment1_rt_uninstall
 assignment1_rt_uninstall: CMakeFiles/assignment1_rt_uninstall.dir/build.make
@@ -82,6 +82,6 @@ CMakeFiles/assignment1_rt_uninstall.dir/clean:
 .PHONY : CMakeFiles/assignment1_rt_uninstall.dir/clean
 
 CMakeFiles/assignment1_rt_uninstall.dir/depend:
-	cd /home/ertoto/RTAssig/build/assignment1_rt && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/ertoto/RTAssig/src/assignment1_rt /home/ertoto/RTAssig/src/assignment1_rt /home/ertoto/RTAssig/build/assignment1_rt /home/ertoto/RTAssig/build/assignment1_rt /home/ertoto/RTAssig/build/assignment1_rt/CMakeFiles/assignment1_rt_uninstall.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/src/assignment1_rt /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/src/assignment1_rt /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt/CMakeFiles/assignment1_rt_uninstall.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/assignment1_rt_uninstall.dir/depend
 

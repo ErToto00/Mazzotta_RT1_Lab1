@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/ertoto/RTAssig/src/assignment1_rt/src/ui_node.cpp" "CMakeFiles/ui_node.dir/src/ui_node.cpp.o" "gcc" "CMakeFiles/ui_node.dir/src/ui_node.cpp.o.d"
+  "/home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/src/assignment1_rt/src/ui_node.cpp" "CMakeFiles/ui_node.dir/src/ui_node.cpp.o" "gcc" "CMakeFiles/ui_node.dir/src/ui_node.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

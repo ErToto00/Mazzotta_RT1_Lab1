@@ -25,6 +25,7 @@ class DistanceNode(Node):
         self.state_start_time = 0.0
         self.active_turtle_pub = None # Publisher for the turtle currently avoiding
         self.active_turtle_name = ""
+        self.recovery_speed = 1.0 # Default recovery speed
 
         # --- Subscribers ---
         self.subscription_t1 = self.create_subscription(
@@ -50,7 +51,7 @@ class DistanceNode(Node):
         self.pose_t2 = msg
         self.check_and_trigger_avoidance()
 
-    def trigger_avoidance(self, publisher, turtle_name):
+    def trigger_avoidance(self, publisher, turtle_name, current_velocity):
         """
         Triggers the avoidance state machine.
         """
@@ -61,7 +62,12 @@ class DistanceNode(Node):
         self.state_start_time = self.get_clock().now().nanoseconds / 1e9
         self.active_turtle_pub = publisher
         self.active_turtle_name = turtle_name
-        self.get_logger().warn(f'{turtle_name} collision detected! Stopping, then turning 180 degrees.')
+        
+        # Calculate Recovery Speed (50% of current speed)
+        # Ensure a minimum speed to avoid getting stuck if collision happened at very low speed
+        self.recovery_speed = max(abs(current_velocity) * 0.5, 0.1)
+        
+        self.get_logger().warn(f'{turtle_name} collision detected! Stopping, then turning 180 degrees. Recovery Speed: {self.recovery_speed:.2f}')
 
     def check_wall_collision(self, pose):
         """
@@ -106,12 +112,12 @@ class DistanceNode(Node):
             # Wall Logic
             # Check Turtle 1
             if abs(self.pose_t1.linear_velocity) > 0.1 and self.check_wall_collision(self.pose_t1):
-                self.trigger_avoidance(self.cmd_vel_pub_t1, "Turtle 1")
+                self.trigger_avoidance(self.cmd_vel_pub_t1, "Turtle 1", self.pose_t1.linear_velocity)
                 return
 
             # Check Turtle 2
             if abs(self.pose_t2.linear_velocity) > 0.1 and self.check_wall_collision(self.pose_t2):
-                self.trigger_avoidance(self.cmd_vel_pub_t2, "Turtle 2")
+                self.trigger_avoidance(self.cmd_vel_pub_t2, "Turtle 2", self.pose_t2.linear_velocity)
                 return
             
             # Distance Constraint (< TURTLE_COLLISION_RADIUS)
@@ -119,9 +125,9 @@ class DistanceNode(Node):
             dist = math.sqrt((self.pose_t1.x - self.pose_t2.x)**2 + (self.pose_t1.y - self.pose_t2.y)**2)
             if dist < TURTLE_COLLISION_RADIUS:
                  if abs(self.pose_t1.linear_velocity) > 0.1:
-                    self.trigger_avoidance(self.cmd_vel_pub_t1, "Turtle 1")
+                    self.trigger_avoidance(self.cmd_vel_pub_t1, "Turtle 1", self.pose_t1.linear_velocity)
                  elif abs(self.pose_t2.linear_velocity) > 0.1:
-                    self.trigger_avoidance(self.cmd_vel_pub_t2, "Turtle 2")
+                    self.trigger_avoidance(self.cmd_vel_pub_t2, "Turtle 2", self.pose_t2.linear_velocity)
 
     def control_logic(self):
         # 1. Always publish distance if poses are available
@@ -163,9 +169,9 @@ class DistanceNode(Node):
                 self.get_logger().info('Transitioning to MOVING')
 
         elif self.state == STATE_MOVING:
-            # Action: Publish Move Forward
+            # Action: Publish Move Forward (at Recovery Speed)
             move_msg = Twist()
-            move_msg.linear.x = 1.0
+            move_msg.linear.x = self.recovery_speed
             self.active_turtle_pub.publish(move_msg)
             
             # Transition: After 0.5s -> IDLE

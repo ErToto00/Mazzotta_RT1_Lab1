@@ -54,10 +54,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/ertoto/RTAssig/src/assignment1_rt
+CMAKE_SOURCE_DIR = /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/src/assignment1_rt
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/ertoto/RTAssig/build/assignment1_rt
+CMAKE_BINARY_DIR = /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt
 
 #=============================================================================
 # Directory level rules for the build root directory
@@ -83,14 +83,14 @@ clean: CMakeFiles/ui_node.dir/clean
 CMakeFiles/uninstall.dir/all: CMakeFiles/assignment1_rt_uninstall.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/uninstall.dir/build.make CMakeFiles/uninstall.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/uninstall.dir/build.make CMakeFiles/uninstall.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ertoto/RTAssig/build/assignment1_rt/CMakeFiles --progress-num= "Built target uninstall"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt/CMakeFiles --progress-num= "Built target uninstall"
 .PHONY : CMakeFiles/uninstall.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/uninstall.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ertoto/RTAssig/build/assignment1_rt/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt/CMakeFiles 0
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/uninstall.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ertoto/RTAssig/build/assignment1_rt/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt/CMakeFiles 0
 .PHONY : CMakeFiles/uninstall.dir/rule
 
 # Convenience name for target.
@@ -109,14 +109,14 @@ CMakeFiles/uninstall.dir/clean:
 CMakeFiles/assignment1_rt_uninstall.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/assignment1_rt_uninstall.dir/build.make CMakeFiles/assignment1_rt_uninstall.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/assignment1_rt_uninstall.dir/build.make CMakeFiles/assignment1_rt_uninstall.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ertoto/RTAssig/build/assignment1_rt/CMakeFiles --progress-num= "Built target assignment1_rt_uninstall"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt/CMakeFiles --progress-num= "Built target assignment1_rt_uninstall"
 .PHONY : CMakeFiles/assignment1_rt_uninstall.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/assignment1_rt_uninstall.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ertoto/RTAssig/build/assignment1_rt/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt/CMakeFiles 0
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/assignment1_rt_uninstall.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ertoto/RTAssig/build/assignment1_rt/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt/CMakeFiles 0
 .PHONY : CMakeFiles/assignment1_rt_uninstall.dir/rule
 
 # Convenience name for target.
@@ -135,14 +135,14 @@ CMakeFiles/assignment1_rt_uninstall.dir/clean:
 CMakeFiles/ui_node.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ui_node.dir/build.make CMakeFiles/ui_node.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ui_node.dir/build.make CMakeFiles/ui_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ertoto/RTAssig/build/assignment1_rt/CMakeFiles --progress-num=1,2 "Built target ui_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt/CMakeFiles --progress-num=1,2 "Built target ui_node"
 .PHONY : CMakeFiles/ui_node.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/ui_node.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ertoto/RTAssig/build/assignment1_rt/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt/CMakeFiles 2
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/ui_node.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ertoto/RTAssig/build/assignment1_rt/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt/CMakeFiles 0
 .PHONY : CMakeFiles/ui_node.dir/rule
 
 # Convenience name for target.
