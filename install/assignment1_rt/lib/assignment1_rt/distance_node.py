@@ -27,19 +27,18 @@ class DistanceNode(Node):
         self.active_turtle_name = ""
         self.recovery_speed = 1.0 # Default recovery speed
 
-        # --- Subscribers ---
+        # Subscribers
         self.subscription_t1 = self.create_subscription(
             Pose, '/turtle1/pose', self.listener_callback_t1, 10)
         self.subscription_t2 = self.create_subscription(
             Pose, '/turtle2/pose', self.listener_callback_t2, 10)
 
-        # --- Publishers ---
+        # Publishers
         self.dist_publisher = self.create_publisher(Float32, '/turtle_distance', 10)
         self.cmd_vel_pub_t1 = self.create_publisher(Twist, '/turtle1/cmd_vel', 10)
         self.cmd_vel_pub_t2 = self.create_publisher(Twist, '/turtle2/cmd_vel', 10)
 
-        # --- Timer ---
-        # Run at 20Hz (0.05s) for smooth state updates and publishing
+        # Timer
         self.timer = self.create_timer(0.05, self.control_logic)
         self.get_logger().info('Distance Node (State Machine) started.')
 
@@ -52,9 +51,6 @@ class DistanceNode(Node):
         self.check_and_trigger_avoidance()
 
     def trigger_avoidance(self, publisher, turtle_name, current_velocity):
-        """
-        Triggers the avoidance state machine.
-        """
         if self.state != STATE_IDLE:
             return
 
@@ -70,10 +66,6 @@ class DistanceNode(Node):
         self.get_logger().warn(f'{turtle_name} collision detected! Stopping, then turning 180 degrees. Recovery Speed: {self.recovery_speed:.2f}')
 
     def check_wall_collision(self, pose):
-        """
-        Checks if the turtle is hitting a wall AND moving towards it.
-        Limits: WALL_COLLISION_RADIUS (1.0) buffer from 0.0 and 11.0
-        """
         WALL_COLLISION_RADIUS = 1.0
         LOWER_LIMIT = WALL_COLLISION_RADIUS
         UPPER_LIMIT = 11.0 - WALL_COLLISION_RADIUS
@@ -130,7 +122,7 @@ class DistanceNode(Node):
                     self.trigger_avoidance(self.cmd_vel_pub_t2, "Turtle 2", self.pose_t2.linear_velocity)
 
     def control_logic(self):
-        # 1. Always publish distance if poses are available
+        # 1. Publish distance if poses are available
         if self.pose_t1 is not None and self.pose_t2 is not None:
             dist = math.sqrt((self.pose_t1.x - self.pose_t2.x)**2 + (self.pose_t1.y - self.pose_t2.y)**2)
             msg_dist = Float32()
@@ -156,30 +148,17 @@ class DistanceNode(Node):
                 self.get_logger().info('Transitioning to TURNING')
 
         elif self.state == STATE_TURNING:
-            # Action: Publish Turn (180 deg)
-            turn_msg = Twist()
-            # Turn 180 degrees (PI radians)
-            turn_msg.angular.z = math.pi
-            self.active_turtle_pub.publish(turn_msg)
+            # Action: Move Backward (at Recovery Speed)
+            back_msg = Twist()
+            back_msg.linear.x = -self.recovery_speed
+            self.active_turtle_pub.publish(back_msg)
             
-            # Transition: After 1.0s -> MOVING
+            # Transition: After 1.0s -> IDLE
             if elapsed >= 1.0:
-                self.state = STATE_MOVING
-                self.state_start_time = current_time
-                self.get_logger().info('Transitioning to MOVING')
-
-        elif self.state == STATE_MOVING:
-            # Action: Publish Move Forward (at Recovery Speed)
-            move_msg = Twist()
-            move_msg.linear.x = self.recovery_speed
-            self.active_turtle_pub.publish(move_msg)
-            
-            # Transition: After 0.5s -> IDLE
-            if elapsed >= 0.5:
                 # Final Stop before Idle
                 stop_msg = Twist()
                 self.active_turtle_pub.publish(stop_msg)
-                
+
                 self.state = STATE_IDLE
                 self.active_turtle_pub = None
                 self.get_logger().info('Maneuver Complete. Back to IDLE')
