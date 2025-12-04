@@ -1,7 +1,7 @@
 # Research Track 1 - Assignment 1 (ROS 2)
 
 ## Project Overview
-This project implements a control system for a multi-turtle simulation using ROS 2. It includes a custom UI for user control, automatic collision avoidance (screen boundaries and the other turtle), and a distance monitoring system.
+This project implements a control system for a dual-turtle simulation using ROS 2. It includes a custom UI for user control, automatic collision avoidance (screen boundaries and the other turtle), and a distance monitoring system.
 
 ## Nodes Description
 
@@ -9,16 +9,16 @@ This project implements a control system for a multi-turtle simulation using ROS
 - **Description**: A command-line interface for controlling the turtles.
 - **Functionality**:
     - Allows the user to select which turtle to control (Turtle 1 or 2) or the shutdown of the program via the 'q' key.
-    - Accepts Linear and Angular velocity inputs. A positive linear velocity corresponds to a forward motion and a positive angular velocity corresponds to a counter-clockwise rotation.
+    - Accepts Linear and Angular velocities inputs. A positive linear velocity corresponds to a forward motion and a positive angular velocity corresponds to a counter-clockwise rotation.
     - Publishes velocity commands to `/turtleX/cmd_vel`.
     - Commands last for 1 second before stopping the turtle. After that time window, a new selection is permitted
 
 ### 2. `distance_node.py` (Python)
 - **Description**: A monitor node that handles collision avoidance and distance tracking.
 - **Functionality**:
-    - **Distance Monitoring**: Calculates and publishes the Euclidean distance between Turtle 1 and Turtle 2 to the `/turtle_distance` topic.
-    - **Wall Collision Avoidance**: Detects if a turtle is approaching the boundaries (limits: 1.0 - 10.0). If detected, it stops the turtle and moves it backward.
-    - **Turtle Collision Avoidance**: Detects if the two turtles are too close (< 1.5 units). If detected, it overrides user control to stop and separate them. In case of collission, the moving turtle is stops and moves backward.
+    - **Distance Monitoring**: Computes and publishes the Euclidean distance between Turtle 1 and Turtle 2 to the `/turtle_distance` topic.
+    - **Wall Collision Avoidance**: Detects if a turtle is approaching the boundaries. If detected, it stops the turtle and moves it backward.
+    - **Turtle Collision Avoidance**: Detects if the two turtles are too close (< 1.5 units). If detected, it overrides user control to stop and moves the selected turtle backward.
     - **State Machine**: Uses a state machine (IDLE, STOPPING, TURNING, MOVING) to manage avoidance maneuvers.
 
 ### 3. `turtle_spawn.py` (Python)
@@ -41,6 +41,8 @@ This project implements a control system for a multi-turtle simulation using ROS
 ### Prerequisites
 - ROS 2 Jazzy
 - `turtlesim` package
+- `colcon` package
+- `turtle_spawn.py` script
 
 ### Build
 Navigate to your workspace root and build the package:
