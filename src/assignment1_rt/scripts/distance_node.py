@@ -113,7 +113,7 @@ class DistanceNode(Node):
                 return
             
             # Distance Constraint (< TURTLE_COLLISION_RADIUS)
-            TURTLE_COLLISION_RADIUS = 1.5
+            TURTLE_COLLISION_RADIUS = 1.2
             dist = math.sqrt((self.pose_t1.x - self.pose_t2.x)**2 + (self.pose_t1.y - self.pose_t2.y)**2)
             if dist < TURTLE_COLLISION_RADIUS:
                  if abs(self.pose_t1.linear_velocity) > 0.1:

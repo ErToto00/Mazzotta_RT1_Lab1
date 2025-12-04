@@ -33,7 +33,7 @@ int main(int argc, char **argv){
             active_publisher = pub_turtle1;
         } else if (robot_choice == "2") {
             active_publisher = pub_turtle2;
-        } else if (robot_choice == "q"){
+        } else if (robot_choice == "q" || robot_choice == "Q"){
             std::cout << "Exiting UI..." << std::endl;
             break;
         } else {

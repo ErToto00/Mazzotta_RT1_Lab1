@@ -11,7 +11,7 @@ This project implements a control system for a multi-turtle simulation using ROS
     - Allows the user to select which turtle to control (Turtle 1 or 2) or the shutdown of the program via the 'q' key.
     - Accepts Linear and Angular velocity inputs. A positive linear velocity corresponds to a forward motion and a positive angular velocity corresponds to a counter-clockwise rotation.
     - Publishes velocity commands to `/turtleX/cmd_vel`.
-    - Commands last for 1 second before stopping the turtle.
+    - Commands last for 1 second before stopping the turtle. After that time window, a new selection is permitted
 
 ### 2. `distance_node.py` (Python)
 - **Description**: A monitor node that handles collision avoidance and distance tracking.
