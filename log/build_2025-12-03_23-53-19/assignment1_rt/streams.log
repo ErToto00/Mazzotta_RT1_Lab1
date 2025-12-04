@@ -1,0 +1,29 @@
+[0.006s] Invoking command in '/home/ertoto/RTAssig/build/assignment1_rt': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ertoto/RTAssig/build/assignment1_rt -- -j32 -l32
+[0.049s] [ 50%] [32mBuilding CXX object CMakeFiles/ui_node.dir/src/ui_node.cpp.o[0m
+[1.922s] [100%] [32m[1mLinking CXX executable ui_node[0m
+[2.005s] [100%] Built target ui_node
+[2.017s] Invoked command in '/home/ertoto/RTAssig/build/assignment1_rt' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ertoto/RTAssig/build/assignment1_rt -- -j32 -l32
+[2.024s] Invoking command in '/home/ertoto/RTAssig/build/assignment1_rt': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ertoto/RTAssig/build/assignment1_rt
+[2.030s] -- Install configuration: ""
+[2.030s] -- Installing: /home/ertoto/RTAssig/install/assignment1_rt/lib/assignment1_rt/ui_node
+[2.031s] -- Set non-toolchain portion of runtime path of "/home/ertoto/RTAssig/install/assignment1_rt/lib/assignment1_rt/ui_node" to ""
+[2.031s] -- Up-to-date: /home/ertoto/RTAssig/install/assignment1_rt/lib/assignment1_rt/distance_node.py
+[2.031s] -- Up-to-date: /home/ertoto/RTAssig/install/assignment1_rt/lib/assignment1_rt/turtle_spawn.py
+[2.031s] -- Up-to-date: /home/ertoto/RTAssig/install/assignment1_rt/share/assignment1_rt//launch
+[2.031s] -- Installing: /home/ertoto/RTAssig/install/assignment1_rt/share/assignment1_rt//launch/launcher.py
+[2.031s] -- Up-to-date: /home/ertoto/RTAssig/install/assignment1_rt/share/ament_index/resource_index/package_run_dependencies/assignment1_rt
+[2.031s] -- Up-to-date: /home/ertoto/RTAssig/install/assignment1_rt/share/ament_index/resource_index/parent_prefix_path/assignment1_rt
+[2.031s] -- Up-to-date: /home/ertoto/RTAssig/install/assignment1_rt/share/assignment1_rt/environment/ament_prefix_path.sh
+[2.031s] -- Up-to-date: /home/ertoto/RTAssig/install/assignment1_rt/share/assignment1_rt/environment/ament_prefix_path.dsv
+[2.031s] -- Up-to-date: /home/ertoto/RTAssig/install/assignment1_rt/share/assignment1_rt/environment/path.sh
+[2.031s] -- Up-to-date: /home/ertoto/RTAssig/install/assignment1_rt/share/assignment1_rt/environment/path.dsv
+[2.031s] -- Up-to-date: /home/ertoto/RTAssig/install/assignment1_rt/share/assignment1_rt/local_setup.bash
+[2.031s] -- Up-to-date: /home/ertoto/RTAssig/install/assignment1_rt/share/assignment1_rt/local_setup.sh
+[2.031s] -- Up-to-date: /home/ertoto/RTAssig/install/assignment1_rt/share/assignment1_rt/local_setup.zsh
+[2.032s] -- Up-to-date: /home/ertoto/RTAssig/install/assignment1_rt/share/assignment1_rt/local_setup.dsv
+[2.032s] -- Installing: /home/ertoto/RTAssig/install/assignment1_rt/share/assignment1_rt/package.dsv
+[2.033s] -- Up-to-date: /home/ertoto/RTAssig/install/assignment1_rt/share/ament_index/resource_index/packages/assignment1_rt
+[2.033s] -- Up-to-date: /home/ertoto/RTAssig/install/assignment1_rt/share/assignment1_rt/cmake/assignment1_rtConfig.cmake
+[2.033s] -- Up-to-date: /home/ertoto/RTAssig/install/assignment1_rt/share/assignment1_rt/cmake/assignment1_rtConfig-version.cmake
+[2.033s] -- Up-to-date: /home/ertoto/RTAssig/install/assignment1_rt/share/assignment1_rt/package.xml
+[2.033s] Invoked command in '/home/ertoto/RTAssig/build/assignment1_rt' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ertoto/RTAssig/build/assignment1_rt

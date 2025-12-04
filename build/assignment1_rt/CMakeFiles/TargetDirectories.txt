@@ -1,0 +1,10 @@
+/home/ertoto/RTAssig/build/assignment1_rt/CMakeFiles/uninstall.dir
+/home/ertoto/RTAssig/build/assignment1_rt/CMakeFiles/assignment1_rt_uninstall.dir
+/home/ertoto/RTAssig/build/assignment1_rt/CMakeFiles/ui_node.dir
+/home/ertoto/RTAssig/build/assignment1_rt/CMakeFiles/test.dir
+/home/ertoto/RTAssig/build/assignment1_rt/CMakeFiles/edit_cache.dir
+/home/ertoto/RTAssig/build/assignment1_rt/CMakeFiles/rebuild_cache.dir
+/home/ertoto/RTAssig/build/assignment1_rt/CMakeFiles/list_install_components.dir
+/home/ertoto/RTAssig/build/assignment1_rt/CMakeFiles/install.dir
+/home/ertoto/RTAssig/build/assignment1_rt/CMakeFiles/install/local.dir
+/home/ertoto/RTAssig/build/assignment1_rt/CMakeFiles/install/strip.dir
