@@ -5,6 +5,7 @@ import math
 from turtlesim.msg import Pose
 from geometry_msgs.msg import Twist
 from std_msgs.msg import Float32
+from assignment1_rt.srv import SetDistanceThreshold
 
 # State Definitions
 STATE_IDLE = 0
@@ -27,6 +28,12 @@ class DistanceNode(Node):
         self.active_turtle_name = ""
         self.recovery_speed = 1.0 # Default recovery speed
 
+        self.recovery_speed = 1.0 # Default recovery speed
+        self.collision_threshold = 1.0 # Default collision threshold
+
+        # Service
+        self.srv = self.create_service(SetDistanceThreshold, 'set_distance_threshold', self.set_distance_threshold_callback)
+
         # Subscribers
         self.subscription_t1 = self.create_subscription(
             Pose, '/turtle1/pose', self.listener_callback_t1, 10)
@@ -41,6 +48,21 @@ class DistanceNode(Node):
         # Timer
         self.timer = self.create_timer(0.05, self.control_logic)
         self.get_logger().info('Distance Node (State Machine) started.')
+
+    def set_distance_threshold_callback(self, request, response):
+        if request.action == "increase":
+            self.collision_threshold += abs(request.value)
+            self.get_logger().info(f'Threshold increased to {self.collision_threshold}')
+        elif request.action == "decrease":
+            self.collision_threshold -= abs(request.value)
+            self.get_logger().info(f'Threshold decreased to {self.collision_threshold}')
+        else:
+            self.get_logger().warn('Invalid action received. Use "increase" or "decrease".')
+            response.success = False
+            return response
+        
+        response.success = True
+        return response
 
     def listener_callback_t1(self, msg):
         self.pose_t1 = msg
@@ -112,10 +134,9 @@ class DistanceNode(Node):
                 self.trigger_avoidance(self.cmd_vel_pub_t2, "Turtle 2", self.pose_t2.linear_velocity)
                 return
             
-            # Distance Constraint (< TURTLE_COLLISION_RADIUS)
-            TURTLE_COLLISION_RADIUS = 1.2
+            # Distance Constraint (< self.collision_threshold)
             dist = math.sqrt((self.pose_t1.x - self.pose_t2.x)**2 + (self.pose_t1.y - self.pose_t2.y)**2)
-            if dist < TURTLE_COLLISION_RADIUS:
+            if dist < self.collision_threshold:
                  if abs(self.pose_t1.linear_velocity) > 0.1:
                     self.trigger_avoidance(self.cmd_vel_pub_t1, "Turtle 1", self.pose_t1.linear_velocity)
                  elif abs(self.pose_t2.linear_velocity) > 0.1:

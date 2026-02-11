@@ -10,6 +10,11 @@ endif()
 find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)
 find_package(geometry_msgs REQUIRED)
+find_package(rosidl_default_generators REQUIRED)
+
+rosidl_generate_interfaces(${PROJECT_NAME}
+  "srv/SetDistanceThreshold.srv"
+)
 
 # 2. Build the C++ Node ui_node
 add_executable(ui_node src/ui_node.cpp)
