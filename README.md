@@ -66,3 +66,8 @@ graph TD
     Dist -->|Override /turtleX/cmd_vel| Sim
     Spawn[Spawner Node] -->|/spawn| Sim
 ```
+
+## Exam changes
+
+### ui_node.cpp
+The while loop inside the main now can "teleport" the turtle by killing it and respawing it in the desired position.

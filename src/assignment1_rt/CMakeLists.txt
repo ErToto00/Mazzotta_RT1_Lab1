@@ -10,10 +10,11 @@ endif()
 find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)
 find_package(geometry_msgs REQUIRED)
+find_package(turtlesim REQUIRED)
 
 # 2. Build the C++ Node ui_node
 add_executable(ui_node src/ui_node.cpp)
-ament_target_dependencies(ui_node rclcpp geometry_msgs)
+ament_target_dependencies(ui_node rclcpp geometry_msgs turtlesim)
 
 # 3. Install Rules
 # Install the C++ executable

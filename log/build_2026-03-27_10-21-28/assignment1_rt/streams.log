@@ -1,0 +1,43 @@
+[0.013s] Invoking command in '/home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt -- -j32 -l32
+[0.121s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.837s] -- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.942s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.973s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.011s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.048s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.151s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.154s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.348s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.518s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[1.571s] -- Found turtlesim: 1.8.3 (/opt/ros/jazzy/share/turtlesim/cmake)
+[1.896s] -- Configuring done (1.8s)
+[1.923s] -- Generating done (0.0s)
+[1.933s] -- Build files have been written to: /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt
+[2.076s] [ 50%] [32mBuilding CXX object CMakeFiles/ui_node.dir/src/ui_node.cpp.o[0m
+[5.525s] [100%] [32m[1mLinking CXX executable ui_node[0m
+[6.000s] [100%] Built target ui_node
+[6.033s] Invoked command in '/home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt -- -j32 -l32
+[6.067s] Invoking command in '/home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt
+[6.088s] -- Install configuration: ""
+[6.088s] -- Installing: /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/install/assignment1_rt/lib/assignment1_rt/ui_node
+[6.092s] -- Set non-toolchain portion of runtime path of "/home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/install/assignment1_rt/lib/assignment1_rt/ui_node" to ""
+[6.092s] -- Up-to-date: /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/install/assignment1_rt/lib/assignment1_rt/distance_node.py
+[6.092s] -- Up-to-date: /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/install/assignment1_rt/lib/assignment1_rt/turtle_spawn.py
+[6.092s] -- Up-to-date: /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/install/assignment1_rt/share/assignment1_rt//launch
+[6.092s] -- Up-to-date: /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/install/assignment1_rt/share/assignment1_rt//launch/launcher.py
+[6.093s] -- Up-to-date: /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/install/assignment1_rt/share/ament_index/resource_index/package_run_dependencies/assignment1_rt
+[6.093s] -- Installing: /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/install/assignment1_rt/share/ament_index/resource_index/parent_prefix_path/assignment1_rt
+[6.093s] -- Up-to-date: /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/install/assignment1_rt/share/assignment1_rt/environment/ament_prefix_path.sh
+[6.093s] -- Up-to-date: /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/install/assignment1_rt/share/assignment1_rt/environment/ament_prefix_path.dsv
+[6.093s] -- Up-to-date: /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/install/assignment1_rt/share/assignment1_rt/environment/path.sh
+[6.094s] -- Up-to-date: /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/install/assignment1_rt/share/assignment1_rt/environment/path.dsv
+[6.094s] -- Up-to-date: /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/install/assignment1_rt/share/assignment1_rt/local_setup.bash
+[6.094s] -- Up-to-date: /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/install/assignment1_rt/share/assignment1_rt/local_setup.sh
+[6.094s] -- Up-to-date: /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/install/assignment1_rt/share/assignment1_rt/local_setup.zsh
+[6.094s] -- Up-to-date: /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/install/assignment1_rt/share/assignment1_rt/local_setup.dsv
+[6.094s] -- Installing: /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/install/assignment1_rt/share/assignment1_rt/package.dsv
+[6.094s] -- Up-to-date: /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/install/assignment1_rt/share/ament_index/resource_index/packages/assignment1_rt
+[6.094s] -- Up-to-date: /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/install/assignment1_rt/share/assignment1_rt/cmake/assignment1_rtConfig.cmake
+[6.095s] -- Up-to-date: /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/install/assignment1_rt/share/assignment1_rt/cmake/assignment1_rtConfig-version.cmake
+[6.095s] -- Up-to-date: /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/install/assignment1_rt/share/assignment1_rt/package.xml
+[6.097s] Invoked command in '/home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ertoto/Documenti/GitHub/Mazzotta_RT1_Lab1/build/assignment1_rt

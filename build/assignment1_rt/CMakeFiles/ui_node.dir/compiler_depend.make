@@ -402,6 +402,17 @@ CMakeFiles/ui_node.dir/src/ui_node.cpp.o: /home/ertoto/Documenti/GitHub/Mazzotta
   /opt/ros/jazzy/include/tracetools/tracetools/tracetools.h \
   /opt/ros/jazzy/include/tracetools/tracetools/utils.hpp \
   /opt/ros/jazzy/include/tracetools/tracetools/visibility_control.hpp \
+  /opt/ros/jazzy/include/turtlesim/turtlesim/msg/rosidl_generator_cpp__visibility_control.hpp \
+  /opt/ros/jazzy/include/turtlesim/turtlesim/srv/detail/kill__builder.hpp \
+  /opt/ros/jazzy/include/turtlesim/turtlesim/srv/detail/kill__struct.hpp \
+  /opt/ros/jazzy/include/turtlesim/turtlesim/srv/detail/kill__traits.hpp \
+  /opt/ros/jazzy/include/turtlesim/turtlesim/srv/detail/kill__type_support.hpp \
+  /opt/ros/jazzy/include/turtlesim/turtlesim/srv/detail/spawn__builder.hpp \
+  /opt/ros/jazzy/include/turtlesim/turtlesim/srv/detail/spawn__struct.hpp \
+  /opt/ros/jazzy/include/turtlesim/turtlesim/srv/detail/spawn__traits.hpp \
+  /opt/ros/jazzy/include/turtlesim/turtlesim/srv/detail/spawn__type_support.hpp \
+  /opt/ros/jazzy/include/turtlesim/turtlesim/srv/kill.hpp \
+  /opt/ros/jazzy/include/turtlesim/turtlesim/srv/spawn.hpp \
   /opt/ros/jazzy/include/type_description_interfaces/type_description_interfaces/msg/detail/field__struct.h \
   /opt/ros/jazzy/include/type_description_interfaces/type_description_interfaces/msg/detail/field_type__struct.h \
   /opt/ros/jazzy/include/type_description_interfaces/type_description_interfaces/msg/detail/individual_type_description__struct.h \
@@ -1043,6 +1054,18 @@ CMakeFiles/ui_node.dir/src/ui_node.cpp.o: /home/ertoto/Documenti/GitHub/Mazzotta
 
 /usr/include/c++/13/cstring:
 
+/usr/include/c++/13/cstdint:
+
+/usr/include/c++/13/condition_variable:
+
+/usr/include/c++/13/compare:
+
+/usr/include/c++/13/stdexcept:
+
+/usr/include/c++/13/clocale:
+
+/usr/include/c++/13/chrono:
+
 /opt/ros/jazzy/include/rclcpp/rclcpp/subscription_factory.hpp:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/service.hpp:
@@ -1133,6 +1156,10 @@ CMakeFiles/ui_node.dir/src/ui_node.cpp.o: /home/ertoto/Documenti/GitHub/Mazzotta
 
 /usr/include/c++/13/bits/stl_deque.h:
 
+/usr/include/c++/13/codecvt:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/parameter_client.hpp:
+
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/describe_parameters__type_support.hpp:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/node_interfaces/get_node_base_interface.hpp:
@@ -1157,8 +1184,6 @@ CMakeFiles/ui_node.dir/src/ui_node.cpp.o: /home/ertoto/Documenti/GitHub/Mazzotta
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/macros.hpp:
 
-/usr/include/c++/13/cstdint:
-
 /opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/vector3__struct.hpp:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/intra_process_setting.hpp:
@@ -1179,9 +1204,15 @@ CMakeFiles/ui_node.dir/src/ui_node.cpp.o: /home/ertoto/Documenti/GitHub/Mazzotta
 
 /opt/ros/jazzy/include/rcl/rcl/network_flow_endpoints.h:
 
+/opt/ros/jazzy/include/turtlesim/turtlesim/srv/detail/kill__type_support.hpp:
+
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/set_parameters.hpp:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/rate.hpp:
+
+/usr/include/c++/13/cctype:
+
+/opt/ros/jazzy/include/libstatistics_collector/libstatistics_collector/topic_statistics_collector/constants.hpp:
 
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/floating_point_range__traits.hpp:
 
@@ -1286,6 +1317,8 @@ CMakeFiles/ui_node.dir/src/ui_node.cpp.o: /home/ertoto/Documenti/GitHub/Mazzotta
 /usr/include/c++/13/bits/atomic_futex.h:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/callback_group.hpp:
+
+/opt/ros/jazzy/include/turtlesim/turtlesim/srv/detail/kill__builder.hpp:
 
 /opt/ros/jazzy/include/rcl/rcl/init_options.h:
 
@@ -1439,11 +1472,15 @@ CMakeFiles/ui_node.dir/src/ui_node.cpp.o: /home/ertoto/Documenti/GitHub/Mazzotta
 
 /opt/ros/jazzy/include/rcutils/rcutils/visibility_control.h:
 
+/usr/include/c++/13/cstddef:
+
+/opt/ros/jazzy/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__builder.hpp:
+
+/opt/ros/jazzy/include/builtin_interfaces/builtin_interfaces/msg/detail/time__builder.hpp:
+
 /opt/ros/jazzy/include/rcl/rcl/types.h:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/executor.hpp:
-
-/usr/include/c++/13/condition_variable:
 
 /opt/ros/jazzy/include/rcl/rcl/visibility_control.h:
 
@@ -1495,6 +1532,8 @@ CMakeFiles/ui_node.dir/src/ui_node.cpp.o: /home/ertoto/Documenti/GitHub/Mazzotta
 
 /opt/ros/jazzy/include/rcutils/rcutils/testing/fault_injection.h:
 
+/opt/ros/jazzy/include/turtlesim/turtlesim/srv/detail/spawn__traits.hpp:
+
 /usr/include/c++/13/bits/specfun.h:
 
 /usr/include/c++/13/bits/streambuf.tcc:
@@ -1515,9 +1554,7 @@ CMakeFiles/ui_node.dir/src/ui_node.cpp.o: /home/ertoto/Documenti/GitHub/Mazzotta
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:
 
-/usr/include/c++/13/unordered_set:
-
-/opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/twist__struct.hpp:
+/opt/ros/jazzy/include/turtlesim/turtlesim/msg/rosidl_generator_cpp__visibility_control.hpp:
 
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/parameter_descriptor.hpp:
 
@@ -1655,13 +1692,11 @@ CMakeFiles/ui_node.dir/src/ui_node.cpp.o: /home/ertoto/Documenti/GitHub/Mazzotta
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/wait_result.hpp:
 
+/opt/ros/jazzy/include/turtlesim/turtlesim/srv/detail/spawn__struct.hpp:
+
 /opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:
 
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/set_parameters__type_support.hpp:
-
-/usr/include/c++/13/stdexcept:
-
-/usr/include/c++/13/clocale:
 
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter__builder.hpp:
 
@@ -1813,6 +1848,12 @@ CMakeFiles/ui_node.dir/src/ui_node.cpp.o: /home/ertoto/Documenti/GitHub/Mazzotta
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/waitable.hpp:
 
+/usr/include/c++/13/unordered_set:
+
+/opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/twist__struct.hpp:
+
+/opt/ros/jazzy/include/turtlesim/turtlesim/srv/spawn.hpp:
+
 /usr/include/c++/13/bits/locale_facets.tcc:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/event_handler.hpp:
@@ -1863,13 +1904,17 @@ CMakeFiles/ui_node.dir/src/ui_node.cpp.o: /home/ertoto/Documenti/GitHub/Mazzotta
 
 /opt/ros/jazzy/include/rcutils/rcutils/types/rcutils_ret.h:
 
-/usr/include/c++/13/chrono:
-
 /opt/ros/jazzy/include/rcutils/rcutils/types/string_array.h:
 
 /opt/ros/jazzy/include/rcutils/rcutils/types/string_map.h:
 
+/opt/ros/jazzy/include/turtlesim/turtlesim/srv/detail/kill__traits.hpp:
+
 /opt/ros/jazzy/include/rcutils/rcutils/types/uint8_array.h:
+
+/usr/include/c++/13/cerrno:
+
+/usr/include/c++/13/bits/stringfwd.h:
 
 /opt/ros/jazzy/include/rcutils/rcutils/visibility_control_macros.h:
 
@@ -1987,6 +2032,8 @@ CMakeFiles/ui_node.dir/src/ui_node.cpp.o: /home/ertoto/Documenti/GitHub/Mazzotta
 
 /opt/ros/jazzy/include/rmw/rmw/types.h:
 
+/opt/ros/jazzy/include/turtlesim/turtlesim/srv/detail/kill__struct.hpp:
+
 /opt/ros/jazzy/include/rclcpp/rclcpp/topic_statistics/subscription_topic_statistics.hpp:
 
 /opt/ros/jazzy/include/rosidl_dynamic_typesupport/rosidl_dynamic_typesupport/api/dynamic_type.h:
@@ -2094,6 +2141,10 @@ CMakeFiles/ui_node.dir/src/ui_node.cpp.o: /home/ertoto/Documenti/GitHub/Mazzotta
 /opt/ros/jazzy/include/rclcpp/rclcpp/any_subscription_callback.hpp:
 
 /opt/ros/jazzy/include/tracetools/tracetools/utils.hpp:
+
+/opt/ros/jazzy/include/turtlesim/turtlesim/srv/detail/spawn__builder.hpp:
+
+/opt/ros/jazzy/include/turtlesim/turtlesim/srv/detail/spawn__type_support.hpp:
 
 /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/message_type_support_struct.h:
 
@@ -2253,6 +2304,8 @@ CMakeFiles/ui_node.dir/src/ui_node.cpp.o: /home/ertoto/Documenti/GitHub/Mazzotta
 
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/describe_parameters__builder.hpp:
 
+/opt/ros/jazzy/include/turtlesim/turtlesim/srv/kill.hpp:
+
 /usr/include/c++/13/bits/streambuf_iterator.h:
 
 /usr/include/c++/13/bits/string_view.tcc:
@@ -2268,23 +2321,3 @@ CMakeFiles/ui_node.dir/src/ui_node.cpp.o: /home/ertoto/Documenti/GitHub/Mazzotta
 /usr/include/c++/13/bits/unordered_map.h:
 
 /usr/include/c++/13/bits/uses_allocator_args.h:
-
-/opt/ros/jazzy/include/libstatistics_collector/libstatistics_collector/topic_statistics_collector/constants.hpp:
-
-/usr/include/c++/13/cctype:
-
-/usr/include/c++/13/bits/stringfwd.h:
-
-/usr/include/c++/13/cerrno:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/parameter_client.hpp:
-
-/usr/include/c++/13/codecvt:
-
-/usr/include/c++/13/compare:
-
-/opt/ros/jazzy/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__builder.hpp:
-
-/opt/ros/jazzy/include/builtin_interfaces/builtin_interfaces/msg/detail/time__builder.hpp:
-
-/usr/include/c++/13/cstddef:
