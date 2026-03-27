@@ -9,6 +9,42 @@
 #include <map>
 #include <limits>
 
+// Helper function to spawn a turtle
+bool spawn_turtle(
+    std::shared_ptr<rclcpp::Node> node,
+    std::shared_ptr<rclcpp::Client<turtlesim::srv::Spawn>> spawn_client,
+    float x, float y, float theta, const std::string& name,
+    bool is_teleport = false) 
+{
+    if (!spawn_client->wait_for_service(std::chrono::seconds(1))) {
+        RCLCPP_ERROR(node->get_logger(), "Spawn service not available.");
+        return false;
+    }
+
+    auto request = std::make_shared<turtlesim::srv::Spawn::Request>();
+    request->x = x;
+    request->y = y;
+    request->theta = theta;
+    request->name = name;
+
+    auto result = spawn_client->async_send_request(request);
+    if (rclcpp::spin_until_future_complete(node, result) == rclcpp::FutureReturnCode::SUCCESS) {
+        if (is_teleport) {
+            RCLCPP_INFO(node->get_logger(), "Successfully teleported (respawned) %s", result.get()->name.c_str());
+        } else {
+            RCLCPP_INFO(node->get_logger(), "Successfully spawned %s", result.get()->name.c_str());
+        }
+        return true;
+    } else {
+        if (is_teleport) {
+            RCLCPP_ERROR(node->get_logger(), "Failed to respawn %s", name.c_str());
+        } else {
+            RCLCPP_ERROR(node->get_logger(), "Failed to call spawn service.");
+        }
+        return false;
+    }
+}
+
 int main(int argc, char **argv){
     
     // Initialize ROS 2 communication
@@ -86,24 +122,9 @@ int main(int argc, char **argv){
             std::cout << "Enter Theta: "; std::cin >> theta;
             std::cout << "Enter name (e.g., turtle3): "; std::cin >> name;
 
-            if (!spawn_client->wait_for_service(std::chrono::seconds(1))) {
-                RCLCPP_ERROR(node->get_logger(), "Spawn service not available.");
-                continue;
-            }
-
-            auto request = std::make_shared<turtlesim::srv::Spawn::Request>();
-            request->x = x;
-            request->y = y;
-            request->theta = theta;
-            request->name = name;
-
-            auto result = spawn_client->async_send_request(request);
-            if (rclcpp::spin_until_future_complete(node, result) == rclcpp::FutureReturnCode::SUCCESS) {
-                RCLCPP_INFO(node->get_logger(), "Successfully spawned %s", result.get()->name.c_str());
+            if (spawn_turtle(node, spawn_client, x, y, theta, name, false)) {
                 // Add publisher proactively
                 publishers[name] = node->create_publisher<geometry_msgs::msg::Twist>("/" + name + "/cmd_vel", 10);
-            } else {
-                RCLCPP_ERROR(node->get_logger(), "Failed to call spawn service.");
             }
 
         } else if (action_choice == "3") {
@@ -130,23 +151,7 @@ int main(int argc, char **argv){
                 continue;
             }
 
-            if (!spawn_client->wait_for_service(std::chrono::seconds(1))) {
-                RCLCPP_ERROR(node->get_logger(), "Spawn service not available.");
-                continue;
-            }
-
-            auto spawn_request = std::make_shared<turtlesim::srv::Spawn::Request>();
-            spawn_request->x = x;
-            spawn_request->y = y;
-            spawn_request->theta = theta;
-            spawn_request->name = name;
-
-            auto spawn_result = spawn_client->async_send_request(spawn_request);
-            if (rclcpp::spin_until_future_complete(node, spawn_result) == rclcpp::FutureReturnCode::SUCCESS) {
-                RCLCPP_INFO(node->get_logger(), "Successfully teleported (respawned) %s", name.c_str());
-            } else {
-                RCLCPP_ERROR(node->get_logger(), "Failed to respawn %s", name.c_str());
-            }
+            spawn_turtle(node, spawn_client, x, y, theta, name, true);
 
         } else {
             std::cout << "Invalid choice. Please try again." << std::endl;

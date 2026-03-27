@@ -70,4 +70,6 @@ graph TD
 ## Exam changes
 
 ### ui_node.cpp
-The while loop inside the main now can "teleport" the turtle by killing it and respawing it in the desired position.
+The while loop inside the `main` function has two new selections from the menu:
+* **2: Spawn a new turtle** Takes as input the coordinates `x,y` and orientation `theta` of the new turtle and its name. Spawns the new turtle in the desired position and orientation.
+* **3: Teleport a turtle** Takes as input the name of the turtle to teleport and the new coordinates `x,y` and orientation `theta`. Kills the turtle in the old position and spawns it in the new one.
